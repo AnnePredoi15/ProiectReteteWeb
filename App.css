@@ -5,14 +5,24 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+html, body, #root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
 body {
     background: linear-gradient(135deg, #d32f2f 0%, #880e4f 100%);
     color: #333;
-    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+#root {
     display: flex;
     flex-direction: column;
+    justify-content: flex-start;
     align-items: center;
-    background-attachment: fixed;
 }
 
 .toast {
@@ -48,6 +58,7 @@ body {
     box-shadow: 0 4px 20px rgba(0,0,0,0.15);
     position: sticky;
     top: 0;
+    left: 0;
     z-index: 100;
 }
 
@@ -96,12 +107,12 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 40px 20px;
+    padding: 28px 20px 40px;
 }
 
 header {
     text-align: center;
-    margin-bottom: 35px;
+    margin-bottom: 28px;
     color: white;
 }
 
